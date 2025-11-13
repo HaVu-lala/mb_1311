@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="food_dr_blue">#3D33A8</color>
+    <color name="background_orange">#F08C3C</color>
+    <color name="login_orange">#F08C3C</color>
+    <color name="login_blue">#4A60A8</color>
+</resources>
